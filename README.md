@@ -131,18 +131,6 @@ env` وأضف المفاتيح التي تريد استخدامها (ملف `.en
 
 ---
 
-## 🧪 الاختبارات والتطوير (Development & Testing)
-
-```bash
-pip install -e ".[dev]"
-pytest -v
-```
-
-اختبار سريع من سطر الأوامر بدون اتصال بمترجم خارجي:
-
-```bash
-python scripts/run_experiment.py --provider sample --tts-provider edge
-```
 
 ---
 
