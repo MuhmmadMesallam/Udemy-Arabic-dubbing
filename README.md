@@ -72,15 +72,6 @@ flowchart LR
 
 ---
 
-## 🚀 التشغيل من الكود المصدري (Quick Start)
-
-### المتطلبات الأساسية
-- **Python 3.11 أو 3.12+** (أو أداة [`uv`](https://docs.astral.sh/uv/)).
-- **FFmpeg (`ffmpeg` و`ffprobe`)** في `PATH` أو داخل مجلد `bin/`.
-- **Google Chrome** أو **Microsoft Edge**.
-
-### Windows 10 / 11
-
 ```bat
 git clone https://github.com/OWNER/REPO.git
 cd REPO
@@ -126,23 +117,7 @@ chmod +x setup.sh start.sh "Udemy Egyptian Dub.command"
 4. تأكد أن الخادم المحلي يعمل (`شغال الآن` في واجهة البرنامج)، ثم افتح أي محاضرة على Udemy وتأكد من تفعيل الترجمة الإنجليزية (CC) في المشغل واضغط تشغيل من الإضافة.
 
 ---
-
-## 🛠️ بناء حزمة ويندوز المستقلة (`.exe` + `.bin`)
-
-لتوليد مجلد تشغيل محمول لويندوز (`UdemyEgyptianDub.exe` + الكود المترجم في `bin/udemy_dub.bin` باستخدام CPython القياسي بدون تحذيرات PyInstaller الكاذبة):
-
-```bat
-.venv\Scripts\python.exe packaging\windows\build_bin_bundle.py --output "windows version" --clean-env --clean-runtime --zip
-```
-
-- ضع `ffmpeg.exe` و`ffprobe.exe` في `bin/` و`uv.exe` في `tools/` ليتم دمجها تلقائياً داخل الحزمة.
-- الخيارات `--clean-env --clean-runtime --zip` تنظف أي مفاتيح `.env` شخصية أو بيئات ثقيلة وتنتج أرشيف `windows version.zip` (~112 MB) جاهز للنشر في **GitHub Releases**.
-
----
-
-## ⚙️ إعدادات `.env` الرئيسية
-
-انسخ [`.env.example`](.env.example) إلى `.env` وأضف المفاتيح التي تريد استخدامها (ملف `.env` مستبعد تلقائياً في `.gitignore` ولا يُرفع إلى Git أبداً):
+env` وأضف المفاتيح التي تريد استخدامها (ملف `.env` مستبعد تلقائياً في `.gitignore` ولا يُرفع إلى Git أبداً):
 
 | المتغير | القيمة الافتراضية | الوصف |
 |---|---|---|
