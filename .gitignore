@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Local secrets & runtime configuration (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Python bytecode, packaging & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+src/*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local runtime directories & downloaded tools
+cache/
+output/
+bin/
+tools/
+windows_wheels/
+
+# Packaged Windows bundle folders & compiled artifacts (upload via GitHub Releases)
+windows version/
+UdemyEgyptianDub/
+*.exe
+*.dll
+*.bin
+*.zip
+*.log
+
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
