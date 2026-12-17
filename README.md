@@ -1,4 +1,4 @@
-<div align="center">
+[<div align="center">
 
 # 🇪🇬 Udemy Egyptian Dub
 ### دبلجة وترجمة كورسات Udemy بالعامية المصرية لحظياً
@@ -72,29 +72,10 @@ flowchart LR
 
 ---
 
-```bat
-git clone https://github.com/OWNER/REPO.git
-cd REPO
-setup.bat
-```
-
-خيارات `setup.bat`:
-- `setup.bat --quick`: تثبيت سريع غير تفاعلي للبيئة الأساسية (`.venv` والاعتماديات و`.env`).
-- `setup.bat --with-offline-tts`: تجهيز القارئ المصري الأوفلاين **Tiny-Voca** في `.venv-nabra`.
-- `setup.bat --with-ollama`: تثبيت `Ollama` وسحب موديل `gemma3:12b`.
-- `setup.bat --start`: تشغيل واجهة البرنامج تلقائياً بعد انتهاء التثبيت.
-
-للتشغيل في أي وقت اضغط مرتين على **`Udemy Egyptian Dub.bat`** أو نفّذ:
-```bat
-start.bat          :: واجهة سطح المكتب (GUI)
-start.bat --cli    :: وضع السيرفر في التيرمنال فقط
-```
-
 ### macOS (Apple Silicon & Intel)
 
 ```bash
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+
 chmod +x setup.sh start.sh "Udemy Egyptian Dub.command"
 ./setup.sh
 ```
@@ -173,3 +154,4 @@ python scripts/run_experiment.py --provider sample --tts-provider edge
 ## 📄 الترخيص (License)
 
 هذا المشروع مرخّص بموجب رخصة [**MIT License**](LICENSE).
+](https://github.com/MuhmmadMesallam/Udemy-Arabic-dubbing)
